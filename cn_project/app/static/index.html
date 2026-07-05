@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ingredient Vision Kitchen - AI Food Detection</title>
+    <link rel="stylesheet" href="/static/styles.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🍳 Ingredient Vision Kitchen</h1>
+            <p>Upload or drag & drop an image to detect ingredients and get recipe suggestions</p>
+        </header>
+
+        <main>
+            <!-- Drag and Drop Zone -->
+            <div id="dropZone" class="drop-zone">
+                <div class="drop-content">
+                    <svg class="upload-icon" width="64" height="64" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                        <polyline points="17 8 12 3 7 8"></polyline>
+                        <line x1="12" y1="3" x2="12" y2="15"></line>
+                    </svg>
+                    <h2>Drag & Drop Image Here</h2>
+                    <p>or click to browse</p>
+                    <input type="file" id="fileInput" accept="image/*" style="display: none;">
+                </div>
+                <div id="previewContainer" class="preview-container" style="display: none;">
+                    <img id="previewImage" alt="Preview">
+                    <button id="removeImage" class="remove-btn">×</button>
+                </div>
+            </div>
+
+            <!-- Loading Indicator -->
+            <div id="loading" class="loading" style="display: none;">
+                <div class="spinner"></div>
+                <p>Analyzing image...</p>
+            </div>
+
+            <!-- Results Section -->
+            <div id="results" class="results" style="display: none;">
+                <!-- Detected Ingredients -->
+                <section class="ingredients-section">
+                    <h2>Detected Ingredients</h2>
+                    <div id="ingredientsList" class="ingredients-list"></div>
+                </section>
+
+                <!-- Dish Suggestions -->
+                <section class="suggestions-section">
+                    <h2>Suggested Dishes</h2>
+                    <div id="suggestionsList" class="suggestions-list"></div>
+                </section>
+            </div>
+
+            <!-- Recipe Modal -->
+            <div id="recipeModal" class="modal" style="display: none;">
+                <div class="modal-content">
+                    <span class="close">&times;</span>
+                    <div id="recipeContent"></div>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <script src="/static/script.js"></script>
+</body>
+</html>

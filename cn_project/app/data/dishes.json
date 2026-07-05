@@ -1,0 +1,200 @@
+[
+  {
+    "name": "Tomato Pasta",
+    "ingredients": ["tomato", "pasta", "garlic", "onion"],
+    "optional": ["cheese", "basil"],
+    "ingredient_details": [
+      {"name": "tomato", "qty": "4-5 medium"},
+      {"name": "pasta", "qty": "400g"},
+      {"name": "garlic", "qty": "3-4 cloves"},
+      {"name": "onion", "qty": "1 medium"},
+      {"name": "cheese", "qty": "50g grated"},
+      {"name": "basil", "qty": "handful"}
+    ],
+    "steps": [
+      "Boil water in a large pot and cook pasta according to package directions until al dente.",
+      "Heat olive oil in a pan over medium heat. Add chopped onion and cook until translucent (3-4 minutes).",
+      "Add minced garlic and cook for 1 minute until fragrant.",
+      "Add diced tomatoes and cook for 5-7 minutes until they break down and form a sauce.",
+      "Season with salt and pepper to taste.",
+      "Drain pasta, reserving 1/2 cup of pasta water.",
+      "Add pasta to the sauce along with a splash of pasta water. Toss to combine.",
+      "Serve hot, garnished with grated cheese and fresh basil if available."
+    ],
+    "cuisine": "italian"
+  },
+  {
+    "name": "Chicken Stir Fry",
+    "ingredients": ["chicken", "onion", "garlic", "bell pepper"],
+    "optional": ["carrot", "broccoli", "rice"],
+    "ingredient_details": [
+      {"name": "chicken", "qty": "500g breast, sliced"},
+      {"name": "onion", "qty": "1 large"},
+      {"name": "garlic", "qty": "2-3 cloves"},
+      {"name": "bell pepper", "qty": "2 medium"},
+      {"name": "carrot", "qty": "2 medium"},
+      {"name": "broccoli", "qty": "1 head"},
+      {"name": "rice", "qty": "2 cups cooked"}
+    ],
+    "steps": [
+      "Cut chicken into bite-sized pieces and season with salt and pepper.",
+      "Heat oil in a large wok or pan over high heat.",
+      "Add chicken and cook until golden and cooked through (5-6 minutes). Remove and set aside.",
+      "Add more oil if needed. Add sliced onion and bell pepper, stir-fry for 2-3 minutes.",
+      "Add minced garlic and any other vegetables (carrot, broccoli). Cook for 2-3 more minutes.",
+      "Return chicken to the pan. Add soy sauce or your preferred stir-fry sauce.",
+      "Toss everything together and cook for 1-2 minutes until well combined.",
+      "Serve hot over rice if available."
+    ],
+    "cuisine": "asian"
+  },
+  {
+    "name": "Vegetable Curry",
+    "ingredients": ["onion", "garlic", "tomato", "potato"],
+    "optional": ["carrot", "cauliflower", "eggplant", "rice"],
+    "ingredient_details": [
+      {"name": "onion", "qty": "1 large"},
+      {"name": "garlic", "qty": "3-4 cloves"},
+      {"name": "tomato", "qty": "2 medium"},
+      {"name": "potato", "qty": "3-4 medium"},
+      {"name": "carrot", "qty": "2 medium"},
+      {"name": "cauliflower", "qty": "1 small head"},
+      {"name": "eggplant", "qty": "1 medium"},
+      {"name": "rice", "qty": "2 cups cooked"}
+    ],
+    "steps": [
+      "Heat oil in a large pot over medium heat. Add chopped onion and cook until golden (5-6 minutes).",
+      "Add minced garlic and cook for 1 minute.",
+      "Add diced tomatoes and cook until soft (3-4 minutes).",
+      "Add curry powder, turmeric, and salt. Stir for 30 seconds.",
+      "Add chopped potatoes and other vegetables. Stir to coat with spices.",
+      "Add water or coconut milk (about 2 cups). Bring to a boil, then reduce heat and simmer for 15-20 minutes until vegetables are tender.",
+      "Adjust seasoning and consistency. Add more water if too thick.",
+      "Serve hot over rice if available."
+    ],
+    "cuisine": "indian"
+  },
+  {
+    "name": "Scrambled Eggs with Vegetables",
+    "ingredients": ["egg", "onion", "garlic"],
+    "optional": ["tomato", "bell pepper", "cheese", "bread"],
+    "ingredient_details": [
+      {"name": "egg", "qty": "4-6"},
+      {"name": "onion", "qty": "1/2 medium"},
+      {"name": "garlic", "qty": "2 cloves"},
+      {"name": "tomato", "qty": "1 medium"},
+      {"name": "bell pepper", "qty": "1/2 medium"},
+      {"name": "cheese", "qty": "30g grated"},
+      {"name": "bread", "qty": "2-4 slices"}
+    ],
+    "steps": [
+      "Chop onion, garlic, and any available vegetables (tomato, bell pepper) into small pieces.",
+      "Heat oil or butter in a pan over medium heat.",
+      "Add onion and cook until soft (2-3 minutes). Add garlic and cook for 30 seconds.",
+      "Add other vegetables if using and cook for 2-3 minutes.",
+      "Beat eggs in a bowl with salt and pepper.",
+      "Pour eggs into the pan. Let them set slightly, then gently scramble with a spatula.",
+      "Cook until eggs are just set (don't overcook). Add cheese if available and stir.",
+      "Serve hot with toast if available."
+    ],
+    "cuisine": "western"
+  },
+  {
+    "name": "Fried Rice",
+    "ingredients": ["rice", "onion", "garlic", "egg"],
+    "optional": ["carrot", "chicken", "bell pepper"],
+    "ingredient_details": [
+      {"name": "rice", "qty": "3 cups cooked, cooled"},
+      {"name": "onion", "qty": "1 medium"},
+      {"name": "garlic", "qty": "2-3 cloves"},
+      {"name": "egg", "qty": "2-3"},
+      {"name": "carrot", "qty": "1 medium"},
+      {"name": "chicken", "qty": "200g diced"},
+      {"name": "bell pepper", "qty": "1 medium"}
+    ],
+    "steps": [
+      "Heat oil in a large wok or pan over high heat.",
+      "Add beaten eggs and scramble quickly. Remove and set aside.",
+      "Add more oil. Add chopped onion and garlic, stir-fry for 1 minute.",
+      "Add diced vegetables (carrot, bell pepper) and any meat (chicken). Cook for 3-4 minutes.",
+      "Add cooked rice. Break up any clumps and stir-fry for 2-3 minutes.",
+      "Add soy sauce and return scrambled eggs to the pan.",
+      "Toss everything together and cook for 1-2 more minutes.",
+      "Serve hot."
+    ],
+    "cuisine": "asian"
+  },
+  {
+    "name": "Roasted Vegetables",
+    "ingredients": ["potato", "carrot", "onion", "garlic"],
+    "optional": ["broccoli", "cauliflower", "bell pepper", "eggplant"],
+    "ingredient_details": [
+      {"name": "potato", "qty": "4-5 medium"},
+      {"name": "carrot", "qty": "3-4 medium"},
+      {"name": "onion", "qty": "2 medium"},
+      {"name": "garlic", "qty": "4-5 cloves"},
+      {"name": "broccoli", "qty": "1 head"},
+      {"name": "cauliflower", "qty": "1 head"},
+      {"name": "bell pepper", "qty": "2 medium"},
+      {"name": "eggplant", "qty": "1 medium"}
+    ],
+    "steps": [
+      "Preheat oven to 200°C (400°F).",
+      "Cut all vegetables into uniform bite-sized pieces.",
+      "Toss vegetables with olive oil, salt, pepper, and any herbs you have.",
+      "Spread vegetables in a single layer on a baking sheet.",
+      "Roast for 20-25 minutes, stirring halfway through, until vegetables are tender and slightly browned.",
+      "Add whole garlic cloves (they'll roast and become sweet).",
+      "Remove from oven and serve hot as a side dish or main course."
+    ],
+    "cuisine": "western"
+  },
+  {
+    "name": "Simple Salad",
+    "ingredients": ["lettuce", "tomato", "onion"],
+    "optional": ["carrot", "cabbage", "cheese", "egg"],
+    "ingredient_details": [
+      {"name": "lettuce", "qty": "1 head"},
+      {"name": "tomato", "qty": "2-3 medium"},
+      {"name": "onion", "qty": "1/2 medium"},
+      {"name": "carrot", "qty": "1-2 medium"},
+      {"name": "cabbage", "qty": "1/4 head"},
+      {"name": "cheese", "qty": "50g"},
+      {"name": "egg", "qty": "2-3 hard-boiled"}
+    ],
+    "steps": [
+      "Wash and dry lettuce. Tear into bite-sized pieces.",
+      "Chop tomatoes into wedges or slices.",
+      "Thinly slice onion (soak in cold water for 10 minutes to reduce sharpness if desired).",
+      "Grate or slice carrot if using.",
+      "Shred cabbage if using.",
+      "Combine all vegetables in a large bowl.",
+      "Add cheese and hard-boiled eggs if available.",
+      "Dress with olive oil, vinegar or lemon juice, salt, and pepper. Toss and serve."
+    ],
+    "cuisine": "western"
+  },
+  {
+    "name": "Eggplant Parmesan",
+    "ingredients": ["eggplant", "tomato", "garlic", "cheese"],
+    "optional": ["onion", "basil"],
+    "ingredient_details": [
+      {"name": "eggplant", "qty": "2 medium"},
+      {"name": "tomato", "qty": "4-5 medium"},
+      {"name": "garlic", "qty": "3-4 cloves"},
+      {"name": "cheese", "qty": "200g grated"},
+      {"name": "onion", "qty": "1 medium"},
+      {"name": "basil", "qty": "handful"}
+    ],
+    "steps": [
+      "Slice eggplant into 1cm rounds. Salt both sides and let sit for 30 minutes to draw out moisture. Pat dry.",
+      "Make tomato sauce: heat oil, sauté chopped onion and garlic, add diced tomatoes, cook until saucy (10-15 minutes).",
+      "Preheat oven to 180°C (350°F).",
+      "Lightly fry or bake eggplant slices until golden (about 5 minutes per side if frying).",
+      "Layer eggplant, tomato sauce, and cheese in a baking dish. Repeat layers.",
+      "Bake for 25-30 minutes until cheese is bubbly and golden.",
+      "Let rest for 10 minutes before serving. Garnish with fresh basil if available."
+    ],
+    "cuisine": "italian"
+  }
+]

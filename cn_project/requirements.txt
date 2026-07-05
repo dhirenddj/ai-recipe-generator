@@ -1,0 +1,34 @@
+# FastAPI and web server
+fastapi==0.104.1
+uvicorn[standard]==0.24.0
+python-multipart==0.0.6
+httpx>=0.27.0
+
+# AI/ML dependencies
+torch>=2.0.0
+torchvision>=0.15.0
+pillow>=10.0.0
+numpy>=1.24.0
+ftfy>=6.1.1
+regex>=2022.10.31
+
+# CLIP for better food detection (optional but highly recommended)
+# Install with: pip install git+https://github.com/openai/CLIP.git
+# Or: pip install ftfy regex tqdm
+# Note: CLIP improves ingredient detection significantly. The app works without it but with reduced accuracy.
+
+# EasyOCR for reading labels on containers and packages (optional but recommended)
+# Install with: pip install easyocr
+# Note: EasyOCR reads text from product labels, ingredient lists, and packaging to identify ingredients.
+# The app works without it but won't be able to read labels.
+
+# Data validation
+pydantic>=1.10.0,<2.0.0
+
+# Optional: for better performance
+# numpy>=1.24.0  # Usually included with torch
+
+# Existing project dependencies
+scapy==2.5.0
+rich==13.7.1
+
